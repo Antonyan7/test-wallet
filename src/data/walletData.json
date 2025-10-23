@@ -1,0 +1,109 @@
+{
+  "cardLimit": "$1500",
+  "cardBalance": "$823.47",
+  "available": "$676.53",
+  "paymentDue": "you've paid your balance",
+  "dailyPoints": "10223K",
+  "transactions": [
+  {
+    "type": "credit",
+    "amount": "+$174.00",
+    "transactionName": "Payment from JPMorgan Chase Bank",
+    "transactionDescription": "Balance top-up received",
+    "date": "2025-10-22",
+    "isPending": false,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/6124/6124995.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$14.06",
+    "transactionName": "Apple",
+    "transactionDescription": "App Store purchase",
+    "date": "2025-10-21",
+    "isPending": true,
+    "authorizedUser": "Diana",
+    "icon": "https://cdn-icons-png.flaticon.com/512/179/179309.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$73.58",
+    "transactionName": "Target",
+    "transactionDescription": "Home essentials",
+    "date": "2025-10-19",
+    "isPending": false,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/888/888857.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$21.61",
+    "transactionName": "IKEA",
+    "transactionDescription": "Furniture purchase",
+    "date": "2025-10-18",
+    "isPending": false,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/888/888879.png"
+  },
+  {
+    "type": "credit",
+    "amount": "+$99.71",
+    "transactionName": "Payment from JPMorgan Chase Bank",
+    "transactionDescription": "Auto credit deposit",
+    "date": "2025-10-17",
+    "isPending": false,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/2331/2331966.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$12.39",
+    "transactionName": "Google",
+    "transactionDescription": "Google One subscription",
+    "date": "2025-10-15",
+    "isPending": false,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/281/281764.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$48.20",
+    "transactionName": "Amazon",
+    "transactionDescription": "Tech accessories order",
+    "date": "2025-10-13",
+    "isPending": false,
+    "authorizedUser": "Mark",
+    "icon": "https://cdn-icons-png.flaticon.com/512/731/731985.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$9.99",
+    "transactionName": "Spotify",
+    "transactionDescription": "Monthly subscription",
+    "date": "2025-10-12",
+    "isPending": true,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/2111/2111624.png"
+  },
+  {
+    "type": "credit",
+    "amount": "+$73.58",
+    "transactionName": "Payment from JPMorgan Chase Bank",
+    "transactionDescription": "Cashback credit",
+    "date": "2025-10-10",
+    "isPending": false,
+    "authorizedUser": null,
+    "icon": "https://cdn-icons-png.flaticon.com/512/2331/2331966.png"
+  },
+  {
+    "type": "payment",
+    "amount": "$23.45",
+    "transactionName": "Starbucks",
+    "transactionDescription": "Coffee & snacks",
+    "date": "2025-10-09",
+    "isPending": false,
+    "authorizedUser": "Elena",
+    "icon": "https://cdn-icons-png.flaticon.com/512/888/888879.png"
+  }
+]
+}
